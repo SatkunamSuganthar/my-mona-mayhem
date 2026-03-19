@@ -1,24 +1,19 @@
 # Mona Mayhem — Copilot Workspace Instructions
 
 ## Development Checklist (mandatory)
-1. `npm run build` — ensure project compiles
-2. `npm run dev` — verify dev server runs without errors
+1. `npm run lint` — static analysis and style checks
+2. `npm run build` — ensure project compiles
+3. `npm run test` — run automated tests
+4. `npm run dev` — verify dev server runs without errors
 
-## Project Overview
-- **What:** A retro arcade-themed GitHub Contribution Battle Arena
-- **Stack:** Astro v5, TypeScript, Node.js adapter (SSR)
-- **Entry point:** `src/pages/index.astro` — single-page battle UI
-- **API:** `src/pages/api/contributions/[username].ts` — proxies GitHub contribution data
-
-## Architecture
-- Astro SSR with `@astrojs/node` adapter in standalone mode
-- Single-page app with inline styles and interactive JavaScript
-- Server-side API route fetches GitHub contribution graphs with 1-hour caching
-- No external UI framework — plain HTML/CSS/JS in `.astro` files
+## Project Summary
+- Retro arcade-themed GitHub Contribution Battle Arena built with Astro v5 and the Node.js adapter (SSR).
+- Single-page battle UI at `src/pages/index.astro` compares GitHub contribution graphs for two users.
+- Server-side API at `src/pages/api/contributions/[username].ts` proxies GitHub contribution data with caching.
 
 ## Conventions
-- Use TypeScript for all new files
-- Keep styling scoped within Astro components or in dedicated CSS files
-- API routes go in `src/pages/api/`
-- Use semantic HTML elements for accessibility
-- Follow the retro arcade visual theme (pixel fonts, neon colors, scanline effects)
+- Use TypeScript for all new files.
+- Scope styling within Astro components or dedicated CSS files; no external UI frameworks.
+- Keep API routes under `src/pages/api/`.
+- Prefer semantic HTML and accessible markup.
+- Maintain the retro arcade visual style (pixel fonts, neon colors, scanline effects).
